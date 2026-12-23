@@ -1,180 +1,422 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111111">
+<title>AZENOR | NIHON EXPLORER</title>
 
-  <!-- CHANGE LE NOM DE TON SITE ICI -->
-  <title>MON NOUVEAU SITE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#101010;color:white;font-family:Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+header{height:75px;background:#090909;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;z-index:20;border-bottom:1px solid #333}
+.logo{font-size:23px;font-weight:bold;letter-spacing:3px}
+.logo span{color:#e52330}
+nav{display:flex;gap:25px;font-size:13px}
+nav a:hover{color:#e52330}
+.hero{height:580px;background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.15)),url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1800') center/cover;display:flex;align-items:center;padding:8%}
+.hero-content{max-width:650px}
+.japanese{color:#ff343d;letter-spacing:5px;font-size:17px}
+.hero h1{font-size:clamp(45px,8vw,85px);margin:18px 0;letter-spacing:4px}
+.hero p{line-height:1.8;color:#ddd;max-width:550px}
+.primary{display:inline-block;background:#d71920;padding:15px 25px;margin-top:25px;border:0;color:white;font-weight:bold}
+.primary:hover{background:#a70e16}
+section{padding:80px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title span{color:#e52330;letter-spacing:4px;font-size:12px}
+.section-title h2{font-size:35px;margin-top:12px}
+.section-title p{color:#aaa;margin-top:12px;line-height:1.7}
+.intro{background:#171717}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.intro img{width:100%;height:330px;object-fit:cover;border-radius:8px}
+.intro p{color:#bbb;line-height:1.9;margin-top:15px}
+.cities{background:#101010}
+.city-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.city-card{background:#191919;border:1px solid #303030;border-radius:9px;overflow:hidden;transition:.3s}
+.city-card:hover{transform:translateY(-7px);border-color:#d71920}
+.city-card img{width:100%;height:190px;object-fit:cover}
+.city-info{padding:22px}
+.city-info small{color:#e52330;letter-spacing:2px}
+.city-info h3{font-size:24px;margin:10px 0}
+.city-info p{color:#aaa;font-size:14px;line-height:1.6;min-height:65px}
+.discover{background:#d71920;color:white;border:0;padding:12px 20px;margin-top:17px;font-weight:bold;width:100%}
+.discover:hover{background:#a70e16}
+.features{background:#171717}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.feature{background:#202020;padding:25px;border-bottom:3px solid #d71920}
+.feature .emoji{font-size:32px}
+.feature h3{margin:15px 0}
+.feature p{color:#aaa;line-height:1.7;font-size:14px}
+.about{text-align:center;background:#101010}
+.about p{max-width:750px;margin:20px auto;color:#aaa;line-height:1.9}
+footer{padding:35px;text-align:center;background:#080808;border-top:1px solid #333;color:#888;font-size:13px}
+footer strong{color:#e52330}
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+/* FICHES DETAILLEES */
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #090909;
-      color: white;
-      min-height: 100vh;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 25px 8%;
-      background: #111;
-      border-bottom: 1px solid #292929;
-    }
-
-    /* NOM DU SITE */
-    .logo {
-      font-size: 25px;
-      font-weight: bold;
-      color: #a78bfa;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin-left: 20px;
-      transition: 0.3s;
-    }
-
-    nav a:hover {
-      color: #a78bfa;
-    }
-
-    .hero {
-      min-height: 80vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 30px;
-      animation: apparition 1.2s ease;
-    }
-
-    .hero h1 {
-      font-size: clamp(38px, 7vw, 65px);
-      margin-bottom: 20px;
-    }
-
-    .hero h1 span {
-      color: #a78bfa;
-    }
-
-    .hero p {
-      color: #aaa;
-      font-size: 18px;
-      max-width: 550px;
-      line-height: 1.6;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 30px;
-      padding: 14px 30px;
-      background: #a78bfa;
-      color: #090909;
-      text-decoration: none;
-      border-radius: 30px;
-      font-weight: bold;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      transform: translateY(-5px);
-      background: white;
-    }
-
-    .section {
-      padding: 60px 10%;
-      text-align: center;
-    }
-
-    .section h2 {
-      margin-bottom: 20px;
-      color: #a78bfa;
-    }
-
-    footer {
-      text-align: center;
-      padding: 25px;
-      color: #777;
-      border-top: 1px solid #292929;
-    }
-
-    @keyframes apparition {
-      from {
-        opacity: 0;
-        transform: translateY(25px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    @media (max-width: 600px) {
-      header {
-        flex-direction: column;
-        gap: 20px;
-      }
-
-      nav a {
-        margin: 0 8px;
-      }
-    }
-  </style>
+.modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.96);overflow-y:auto;padding:20px}
+.modal.active{display:block}
+.modal-content{max-width:1050px;margin:20px auto;background:#111;border:1px solid #383838;border-radius:12px;overflow:hidden}
+.modal-close{position:sticky;top:10px;float:right;margin:12px;background:#d71920;color:white;border:0;padding:12px 17px;border-radius:5px;z-index:5}
+.modal-hero{height:390px;background-size:cover;background-position:center;display:flex;align-items:end;padding:35px;position:relative}
+.modal-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,.9))}
+.modal-heading{position:relative;z-index:1}
+.modal-heading small{color:#ff454c;letter-spacing:4px}
+.modal-heading h1{font-size:clamp(38px,7vw,65px);margin:12px 0}
+.modal-heading p{color:#ddd}
+.modal-body{padding:30px}
+.detail-section{margin:35px 0}
+.detail-section h2{border-left:4px solid #d71920;padding-left:13px;margin-bottom:18px;font-size:24px}
+.detail-section>p{color:#bbb;line-height:1.9}
+.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.detail-card{background:#1d1d1d;padding:20px;border:1px solid #333;border-radius:7px}
+.detail-card h3{margin-bottom:10px;color:#fff}
+.detail-card p{color:#aaa;font-size:14px;line-height:1.7}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.gallery img{width:100%;height:170px;object-fit:cover;border-radius:7px}
+.practical{background:#1b1b1b;padding:22px;border-radius:8px;border-left:3px solid #d71920}
+.practical p{color:#bbb;line-height:1.8;margin-top:8px}
+.modal-footer{text-align:center;padding:25px;border-top:1px solid #333;color:#888}
+@media(max-width:700px){
+ header{padding:0 5%}
+ nav{gap:10px;font-size:10px}
+ .logo{font-size:17px}
+ .hero{height:520px}
+ section{padding:60px 6%}
+ .intro-grid{grid-template-columns:1fr}
+ .modal{padding:5px}
+ .modal-hero{height:290px;padding:20px}
+ .modal-body{padding:20px}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <div class="logo">MON SITE</div>
+<header>
+ <a href="#" class="logo">AZENOR<span>.</span></a>
+ <nav>
+  <a href="#accueil">ACCUEIL</a>
+  <a href="#decouvrir">DESTINATIONS</a>
+  <a href="#culture">CULTURE</a>
+  <a href="#apropos">À PROPOS</a>
+ </nav>
+</header>
 
-    <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#apropos">À propos</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+<main>
 
-  <main>
-    <section class="hero" id="accueil">
-      <h1>Bienvenue sur <span>MON SITE</span></h1>
+<div class="hero" id="accueil">
+ <div class="hero-content">
+  <div class="japanese">日本へようこそ</div>
+  <h1>EXPLORE<br>JAPAN.</h1>
+  <p>Partez à la découverte du Japon, un pays fascinant où les traditions ancestrales rencontrent les technologies du futur.</p>
+  <a href="#decouvrir" class="primary">EXPLORER LE JAPON →</a>
+ </div>
+</div>
 
-      <p>
-        Découvrez mon univers, mes projets
-        et tout ce que je partage ici.
-      </p>
+<section class="intro">
+ <div class="intro-grid">
+  <div>
+   <div class="japanese">DÉCOUVREZ LE JAPON</div>
+   <h2 style="font-size:35px;margin-top:15px">Un pays, mille univers.</h2>
+   <p>Des rues illuminées de Tokyo aux temples paisibles de Kyoto, en passant par les paysages sauvages d'Hokkaido, le Japon possède une diversité exceptionnelle.</p>
+   <p>NIHON EXPLORER vous accompagne dans la découverte de son histoire, de ses régions, de sa gastronomie et de ses traditions.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=1000" alt="Paysage traditionnel japonais">
+ </div>
+</section>
 
-      <a href="#apropos" class="btn">Découvrir</a>
-    </section>
+<section class="cities" id="decouvrir">
+ <div class="section-title">
+  <span>NOS DESTINATIONS</span>
+  <h2>Explorez le Japon</h2>
+  <p>Choisissez une destination et découvrez tout ce qu'elle a à offrir.</p>
+ </div>
 
-    <section class="section" id="apropos">
-      <h2>À propos</h2>
-      <p>
-        Bienvenue sur mon site personnel.
-        Ici, vous pourrez découvrir mes idées
-        et mes différents projets.
-      </p>
-    </section>
+ <div class="city-grid" id="cityGrid"></div>
+</section>
 
-    <section class="section" id="contact">
-      <h2>Contact</h2>
-      <p>Vous pouvez me contacter ici.</p>
-    </section>
-  </main>
+<section class="features" id="culture">
+ <div class="section-title">
+  <span>UN UNIVERS À EXPLORER</span>
+  <h2>La culture japonaise</h2>
+  <p>Bien plus qu'une destination, le Japon est un véritable univers.</p>
+ </div>
 
-  <footer>
-    © 2026 MON SITE - Tous droits réservés
-  </footer>
+ <div class="feature-grid">
+  <div class="feature"><div class="emoji">🏯</div><h3>Traditions</h3><p>Temples, sanctuaires, cérémonies du thé, jardins zen et coutumes japonaises.</p></div>
+  <div class="feature"><div class="emoji">🍜</div><h3>Gastronomie</h3><p>Découvrez les ramen, les sushis, les takoyaki et les nombreuses spécialités régionales.</p></div>
+  <div class="feature"><div class="emoji">🎌</div><h3>Manga & Anime</h3><p>Explorez l'univers des mangas, des animés, des studios et de la culture pop japonaise.</p></div>
+  <div class="feature"><div class="emoji">🚗</div><h3>Automobile</h3><p>Découvrez les constructeurs japonais, les voitures sportives et la culture automobile.</p></div>
+  <div class="feature"><div class="emoji">🌸</div><h3>Nature</h3><p>Montagnes, forêts de bambous, cerisiers en fleurs et paysages volcaniques.</p></div>
+  <div class="feature"><div class="emoji">🏙️</div><h3>Technologie</h3><p>Innovation, robots, transports modernes et architecture futuriste.</p></div>
+ </div>
+</section>
 
-</body>
-</html>
+<section class="about" id="apropos">
+ <div class="section-title">
+  <span>NOTRE IDENTITÉ</span>
+  <h2>AZENOR — L'esprit du Japon</h2>
+ </div>
+ <p>AZENOR est une identité dédiée à la découverte et à la mise en valeur du Japon. À travers NIHON EXPLORER, nous souhaitons faire découvrir la richesse de ce pays, ses paysages, son patrimoine et sa culture.</p>
+ <p>Notre ambition : vous faire voyager, apprendre et explorer le Japon autrement.</p>
+</section>
+
+</main>
+
+<footer>
+ <strong>AZENOR</strong> — NIHON EXPLORER<br><br>
+ L'esprit du Japon · 日本の心<br><br>
+ © 2026 AZENOR. Tous droits réservés.
+</footer>
+
+<!-- FENETRE DES DESTINATIONS -->
+
+<div class="modal" id="modal">
+ <div class="modal-content">
+  <button class="modal-close" onclick="closeModal()">✕ FERMER</button>
+  <div id="modalContent"></div>
+ </div>
+</div>
+
+<script>
+const destinations = [
+
+{
+id:"tokyo",
+name:"Tokyo",
+jp:"東京",
+subtitle:"La capitale entre tradition et futur",
+image:"photo-1540959733332-eab4deabeeaf",
+description:"Tokyo est une métropole fascinante où les gratte-ciel futuristes côtoient les temples historiques. Elle est le centre économique, culturel et technologique du Japon.",
+history:"Anciennement appelée Edo, Tokyo devient la capitale impériale en 1868. La ville s'est développée au fil des décennies pour devenir l'une des plus grandes métropoles du monde.",
+places:[
+["Shibuya","Un quartier célèbre pour son immense carrefour, ses commerces et son ambiance animée."],
+["Shinjuku","Un quartier impressionnant avec ses gratte-ciel, ses restaurants et ses rues lumineuses."],
+["Asakusa","Un quartier traditionnel où se trouve le célèbre temple Sensō-ji."],
+["Tokyo Skytree","Une tour emblématique offrant une vue panoramique sur la ville."],
+["Akihabara","Le quartier incontournable de l'électronique, des jeux vidéo et des mangas."],
+["Ueno","Un quartier culturel connu pour son parc et ses musées."]
+],
+food:[
+["Sushi","Du riz vinaigré accompagné de poisson ou d'autres ingrédients."],
+["Ramen","Des nouilles japonaises servies dans un bouillon savoureux."],
+["Tempura","Des légumes ou fruits de mer enrobés d'une pâte légère."],
+["Monjayaki","Une spécialité locale proche de l'okonomiyaki."]
+],
+culture:"Tokyo mélange les traditions japonaises, la mode, les mangas, les jeux vidéo et les nouvelles technologies. On y trouve également des sanctuaires et de magnifiques jardins traditionnels.",
+transport:"Le réseau ferroviaire et le métro permettent de rejoindre facilement les principaux quartiers. Les cartes de transport Suica et PASMO facilitent les déplacements.",
+tips:"Prévois plusieurs jours pour explorer les différents quartiers. Le printemps et l'automne offrent généralement des conditions agréables.",
+season:"Mars à mai et septembre à novembre sont de bonnes périodes pour découvrir Tokyo.",
+duration:"3 à 5 jours",
+gallery:["photo-1536098561742-ca998e48cbcc","photo-1519501025264-65ba15a82390","photo-1503899036084-c55cdd92da26"]
+},
+
+{
+id:"kyoto",
+name:"Kyoto",
+jp:"京都",
+subtitle:"L'âme traditionnelle du Japon",
+image:"photo-1493976040374-85c8e12f0c0e",
+description:"Kyoto est une ancienne capitale impériale connue pour ses temples, ses jardins, ses sanctuaires et son architecture traditionnelle.",
+history:"Kyoto fut la capitale du Japon pendant plus de mille ans, jusqu'au transfert de la capitale à Tokyo en 1868. Son patrimoine historique est exceptionnel.",
+places:[
+["Fushimi Inari","Un sanctuaire célèbre pour ses milliers de portiques rouges torii."],
+["Kinkaku-ji","Le célèbre Pavillon d'or entouré d'un magnifique jardin."],
+["Arashiyama","Une zone réputée pour sa forêt de bambous et ses paysages."],
+["Gion","Un quartier historique connu pour ses rues traditionnelles."],
+["Kiyomizu-dera","Un temple historique offrant une vue remarquable sur Kyoto."],
+["Nijō-jō","Un château historique lié à l'histoire des shoguns."]
+],
+food:[
+["Matcha","Un thé vert japonais en poudre utilisé dans de nombreuses recettes."],
+["Yudofu","Du tofu mijoté dans un bouillon léger."],
+["Kaiseki","Un repas traditionnel composé de plusieurs petits plats."],
+["Yatsuhashi","Une pâtisserie traditionnelle de Kyoto."]
+],
+culture:"Kyoto est un centre majeur des arts traditionnels japonais : cérémonie du thé, jardins zen, artisanat, théâtre et architecture historique.",
+transport:"Les bus desservent de nombreux sites touristiques. Les trains et le métro sont également utiles pour explorer la ville.",
+tips:"Prévois deux à quatre jours pour découvrir les principaux sites. Le printemps et l'automne sont particulièrement appréciés.",
+season:"Mars à mai et octobre à novembre.",
+duration:"2 à 4 jours",
+gallery:["photo-1478436127897-769e1b3f0f36","photo-1528360983277-13d401cdc186","photo-1493976040374-85c8e12f0c0e"]
+},
+
+{
+id:"osaka",
+name:"Osaka",
+jp:"大阪",
+subtitle:"La ville de la gastronomie et du divertissement",
+image:"photo-1590559899731-a382839e5549",
+description:"Osaka est une grande ville dynamique connue pour sa gastronomie, son humour, ses quartiers animés et son ambiance chaleureuse.",
+history:"Osaka a longtemps été un centre commercial majeur du Japon. Son histoire est notamment liée au château d'Osaka et au développement du commerce.",
+places:[
+["Dotonbori","Un quartier animé célèbre pour ses enseignes lumineuses et ses restaurants."],
+["Château d'Osaka","Un monument historique entouré d'un grand parc."],
+["Umeda","Un quartier moderne rempli de commerces et de gratte-ciel."],
+["Universal Studios Japan","Un parc à thème très populaire."],
+["Shinsekai","Un quartier populaire à l'ambiance rétro."],
+["Kuromon Market","Un marché connu pour ses produits alimentaires."]
+],
+food:[
+["Takoyaki","Des boulettes de pâte contenant du poulpe."],
+["Okonomiyaki","Une galette japonaise garnie selon les envies."],
+["Kushikatsu","Des aliments panés et frits sur des brochettes."],
+["Kitsune Udon","Des nouilles udon servies avec du tofu frit."]
+],
+culture:"Osaka est réputée pour son humour, son théâtre, ses marchés et sa culture culinaire. Les habitants sont souvent associés à une ambiance conviviale.",
+transport:"Le métro et les lignes ferroviaires permettent de rejoindre les principaux quartiers et attractions.",
+tips:"Deux ou trois jours permettent de visiter les incontournables. Osaka constitue aussi une bonne base pour explorer Kyoto et Nara.",
+season:"Le printemps et l'automne sont de bonnes périodes.",
+duration:"2 à 3 jours",
+gallery:["photo-1590559899731-a382839e5549","photo-1578271887552-5ac3a72752bc","photo-1493976040374-85c8e12f0c0e"]
+},
+
+{
+id:"hiroshima",
+name:"Hiroshima",
+jp:"広島",
+subtitle:"Une ville de mémoire et de renouveau",
+image:"photo-1565610222536-ef125c59da2e",
+description:"Hiroshima est une ville importante de l'ouest du Japon. Elle est connue pour son histoire, son mémorial de la paix et sa reconstruction.",
+history:"La ville est profondément marquée par les événements de 1945. Elle est aujourd'hui un symbole international de paix et de résilience.",
+places:[
+["Parc du Mémorial de la Paix","Un lieu de mémoire consacré à la paix."],
+["Dôme de Genbaku","Un monument historique conservé comme témoignage."],
+["Château d'Hiroshima","Un château reconstruit qui présente l'histoire locale."],
+["Île de Miyajima","Une île célèbre pour son sanctuaire et son grand torii."],
+["Itsukushima-jinja","Un sanctuaire historique situé au bord de l'eau."]
+],
+food:[
+["Okonomiyaki d'Hiroshima","Une version locale préparée avec plusieurs couches d'ingrédients."],
+["Huîtres","Une spécialité régionale appréciée dans la région."],
+["Momiji Manju","Une pâtisserie en forme de feuille d'érable."],
+["Tsukemen","Des nouilles servies séparément de leur sauce."]
+],
+culture:"Hiroshima est fortement engagée dans la transmission de la mémoire et la promotion de la paix. Sa région possède aussi une culture culinaire et artisanale riche.",
+transport:"Le tramway est un moyen pratique de découvrir le centre-ville. Les trains et les ferries permettent de rejoindre les environs et Miyajima.",
+tips:"Prévois deux jours pour Hiroshima et une journée supplémentaire pour explorer Miyajima.",
+season:"Le printemps et l'automne offrent de belles conditions de visite.",
+duration:"2 à 3 jours",
+gallery:["photo-1565610222536-ef125c59da2e","photo-1536098561742-ca998e48cbcc","photo-1478436127897-769e1b3f0f36"]
+},
+
+{
+id:"hokkaido",
+name:"Hokkaido",
+jp:"北海道",
+subtitle:"Le Japon sauvage et naturel",
+image:"photo-1490716961549-8c2f4b4a1e5c",
+description:"Hokkaido est la grande île du nord du Japon. Elle est connue pour ses paysages naturels, ses montagnes, ses sources chaudes et ses hivers enneigés.",
+history:"Hokkaido possède une histoire particulière liée au peuple autochtone Aïnou et à son développement moderne à partir du XIXe siècle.",
+places:[
+["Sapporo","La principale ville de l'île, célèbre pour son festival de neige."],
+["Furano","Une région connue pour ses paysages et ses champs de fleurs."],
+["Biei","Une destination appréciée pour ses collines et ses panoramas."],
+["Niseko","Une station réputée pour les sports d'hiver."],
+["Parc national de Shiretoko","Un territoire naturel remarquable."],
+["Lac Toya","Un lac volcanique entouré de montagnes."]
+],
+food:[
+["Ramen de Sapporo","Des nouilles souvent servies dans un bouillon au miso."],
+["Crabe","Un produit de la mer très apprécié dans la région."],
+["Produits laitiers","Hokkaido est réputée pour ses produits laitiers."],
+["Jingisukan","Un plat local à base d'agneau grillé."]
+],
+culture:"Hokkaido possède une identité culturelle particulière, notamment grâce à l'héritage du peuple Aïnou. La région est également connue pour ses festivals et ses activités de plein air.",
+transport:"Les trains relient les grandes villes. La voiture peut être pratique pour explorer les zones naturelles plus éloignées.",
+tips:"L'hiver attire les amateurs de neige. L'été est apprécié pour les randonnées et les paysages fleuris.",
+season:"Décembre à février pour la neige ; juin à août pour les paysages estivaux.",
+duration:"4 à 7 jours",
+gallery:["photo-1501785888041-af3ef285b470","photo-1470770841072-f978cf4d019e","photo-1500530855697-b586d89ba3ee"]
+}
+];
+
+function photo(id,width=900){
+ return "https://images.unsplash.com/"+id+"?auto=format&fit=crop&w="+width+"&q=85";
+}
+
+function renderCities(){
+ const grid=document.getElementById("cityGrid");
+ grid.innerHTML=destinations.map(city=>`
+  <article class="city-card">
+   <img src="${photo(city.image,700)}" alt="${city.name}" loading="lazy">
+   <div class="city-info">
+    <small>${city.jp}</small>
+    <h3>${city.name}</h3>
+    <p>${city.subtitle}</p>
+    <button class="discover" onclick="openCity('${city.id}')">DÉCOUVRIR →</button>
+   </div>
+  </article>
+ `).join("");
+}
+
+function cards(items){
+ return `<div class="detail-grid">${items.map(item=>`
+  <div class="detail-card">
+   <h3>${item[0]}</h3>
+   <p>${item[1]}</p>
+  </div>
+ `).join("")}</div>`;
+}
+
+function openCity(id){
+ const city=destinations.find(item=>item.id===id);
+ if(!city)return;
+
+ document.getElementById("modalContent").innerHTML=`
+  <div class="modal-hero" style="background-image:url('${photo(city.image,1400)}')">
+   <div class="modal-heading">
+    <small>${city.jp} · GUIDE DE VOYAGE AZENOR</small>
+    <h1>${city.name.toUpperCase()}</h1>
+    <p>${city.subtitle}</p>
+   </div>
+  </div>
+
+  <div class="modal-body">
+
+   <div class="detail-section">
+    <h2>📍 Présentation</h2>
+    <p>${city.description}</p>
+   </div>
+
+   <div class="detail-section">
+    <h2>📜 Histoire</h2>
+    <p>${city.history}</p>
+   </div>
+
+   <div class="detail-section">
+    <h2>🏯 Les lieux incontournables</h2>
+    ${cards(city.places)}
+   </div>
+
+   <div class="detail-section">
+    <h2>🍜 Gastronomie locale</h2>
+    ${cards(city.food)}
+   </div>
+
+   <div class="detail-section">
+    <h2>🎎 Culture et traditions</h2>
+    <p>${city.culture}</p>
+   </div>
+
+   <div class="detail-section">
+    <h2>🚄 Se déplacer</h2>
+    <p>${city.transport}</p>
+   </div>
+
+   <div class="detail-section">
+    <h2>📸 Galerie photos</h2>
+    <div class="gallery">
+     ${city.gallery.map(img=>`<img src="${photo(img,700)}" loading="lazy" alt="Paysage de ${city.name}">`).join("")}
+    </div>
+   </div>
+
+   <div class="detail-section">
+ 
+
+
+  
