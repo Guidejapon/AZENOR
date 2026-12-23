@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Le Japon de l'intérieur</title>
+  <style>
+    body {
+      background-color: #0a0a0a;
+      color: #eae6e1;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      text-align: center;
+      padding: 4rem 1.5rem;
+    }
+    h1 {
+      color: #c0392b;
+      font-size: 2.5rem;
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.02em;
+    }
+    .underline {
+      width: 80px;
+      height: 2px;
+      background-color: #c0392b;
+      margin: 0 auto 2rem auto;
+    }
+    .subtitle {
+      font-size: 1.1rem;
+      color: #c9c3bc;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+    p {
+      max-width: 520px;
+      margin: 0 auto;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #eae6e1;
+    }
+  </style>
+</head>
+<body>
+  <h1>Le Japon de l'intérieur</h1>
+  <div class="underline"></div>
+  <p class="subtitle">La culture, vue de l'intérieur</p>
+  <p>Traditions, codes sociaux, vie de tous les jours : découvre le Japon comme les Japonais le vivent.</p>
+</body>
+</html>
