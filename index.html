@@ -2,58 +2,179 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guide de voyage au Japon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CHANGE LE NOM DE TON SITE ICI -->
+  <title>MON NOUVEAU SITE</title>
+
   <style>
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: #101426; color: #eeeae3; font-family: Arial, sans-serif; line-height: 1.7; }
-    header { min-height: 80vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 2rem; background: linear-gradient(transparent 40%, #101426), url("https://commons.wikimedia.org/wiki/Special:FilePath/Torii%20path%20with%20lantern%20at%20Fushimi%20Inari%20Taisha%20Shrine%2C%20Kyoto%2C%20Japan.jpg?width=1600") center/cover; text-shadow: 0 2px 8px black; }
-    h1 { margin: 0; font-size: 3rem; line-height: 1.1; }
-    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; padding: 1rem; }
-    a { color: #ff8a80; }
-    main { max-width: 800px; margin: 0 auto; padding: 0 1.5rem 3rem; }
-    h2 { color: #ff6f66; border-bottom: 2px solid #d7443e; margin-top: 3rem; }
-    img { width: 100%; height: 340px; object-fit: cover; border-radius: 14px; }
-    footer { text-align: center; font-size: .8rem; padding: 2rem 1rem; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #090909;
+      color: white;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 8%;
+      background: #111;
+      border-bottom: 1px solid #292929;
+    }
+
+    /* NOM DU SITE */
+    .logo {
+      font-size: 25px;
+      font-weight: bold;
+      color: #a78bfa;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #a78bfa;
+    }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+      animation: apparition 1.2s ease;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: #a78bfa;
+    }
+
+    .hero p {
+      color: #aaa;
+      font-size: 18px;
+      max-width: 550px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 30px;
+      background: #a78bfa;
+      color: #090909;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-5px);
+      background: white;
+    }
+
+    .section {
+      padding: 60px 10%;
+      text-align: center;
+    }
+
+    .section h2 {
+      margin-bottom: 20px;
+      color: #a78bfa;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #777;
+      border-top: 1px solid #292929;
+    }
+
+    @keyframes apparition {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+    }
   </style>
 </head>
+
 <body>
+
   <header>
-    <h1>Guide de voyage au Japon</h1>
-    <p>Les incontournables et les coins plus calmes.</p>
+    <div class="logo">MON SITE</div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
-  <nav>
-    <a href="#voir">Incontournables</a>
-    <a href="#quartiers">Quartiers calmes</a>
-    <a href="#pratique">Infos pratiques</a>
-  </nav>
-
   <main>
-    <h2 id="voir">Les incontournables</h2>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%2C%20Kyoto%2C%20November%202016%20-01.jpg?width=1200" alt="Temple Kiyomizu-dera à Kyoto">
-    <p><b>Kyoto :</b> le temple Kiyomizu-dera et les milliers de portes rouges de Fushimi Inari.</p>
-    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/20181111%20Itsukushima%20Shrine%20torii-2.jpg?width=1200" alt="Grande porte du sanctuaire d'Itsukushima">
-    <p><b>Miyajima :</b> la grande porte du sanctuaire d'Itsukushima, les pieds dans l'eau à marée haute.</p>
-    <p><b>Tokyo :</b> Shibuya, Asakusa et son temple Senso-ji. <b>Osaka :</b> Dotonbori et sa cuisine de rue.</p>
+    <section class="hero" id="accueil">
+      <h1>Bienvenue sur <span>MON SITE</span></h1>
 
-    <h2 id="quartiers">Les beaux quartiers plus calmes</h2>
-    <p><b>Yanaka (Tokyo) :</b> vieilles rues, petits temples et ambiance d'autrefois.</p>
-    <p><b>Kagurazaka (Tokyo) :</b> ruelles pavées et restaurants discrets.</p>
-    <p><b>Nakazakicho (Osaka) :</b> vieilles maisons transformées en cafés et boutiques.</p>
-    <p><b>Fushimi (Kyoto) :</b> le quartier du saké, avec ses canaux et ses maisons en bois.</p>
+      <p>
+        Découvrez mon univers, mes projets
+        et tout ce que je partage ici.
+      </p>
 
-    <h2 id="pratique">Infos pratiques</h2>
-    <p><b>Quand partir :</b> au printemps ou en automne.</p>
-    <p><b>Transports :</b> une carte Suica ou Icoca, et le Shinkansen entre les grandes villes.</p>
-    <p><b>Avant de partir :</b> vérifie les règles d'entrée sur France Diplomatie.</p>
+      <a href="#apropos" class="btn">Découvrir</a>
+    </section>
+
+    <section class="section" id="apropos">
+      <h2>À propos</h2>
+      <p>
+        Bienvenue sur mon site personnel.
+        Ici, vous pourrez découvrir mes idées
+        et mes différents projets.
+      </p>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <p>Vous pouvez me contacter ici.</p>
+    </section>
   </main>
 
   <footer>
-    Photos Wikimedia Commons (auteurs et licences) :
-    <a href="https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg">Fushimi Inari</a>,
-    <a href="https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg">Kiyomizu-dera</a>,
-    <a href="https://commons.wikimedia.org/wiki/File:20181111_Itsukushima_Shrine_torii-2.jpg">Itsukushima</a>
+    © 2026 MON SITE - Tous droits réservés
   </footer>
+
 </body>
 </html>
