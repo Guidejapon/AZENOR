@@ -2,47 +2,58 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Le Japon de l'intérieur</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide de voyage au Japon</title>
   <style>
-    body {
-      background-color: #0a0a0a;
-      color: #eae6e1;
-      font-family: 'Helvetica Neue', Arial, sans-serif;
-      text-align: center;
-      padding: 4rem 1.5rem;
-    }
-    h1 {
-      color: #c0392b;
-      font-size: 2.5rem;
-      font-weight: 500;
-      margin-bottom: 0.75rem;
-      letter-spacing: 0.02em;
-    }
-    .underline {
-      width: 80px;
-      height: 2px;
-      background-color: #c0392b;
-      margin: 0 auto 2rem auto;
-    }
-    .subtitle {
-      font-size: 1.1rem;
-      color: #c9c3bc;
-      margin-bottom: 1.5rem;
-      font-style: italic;
-    }
-    p {
-      max-width: 520px;
-      margin: 0 auto;
-      font-size: 1rem;
-      line-height: 1.7;
-      color: #eae6e1;
-    }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #101426; color: #eeeae3; font-family: Arial, sans-serif; line-height: 1.7; }
+    header { min-height: 80vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 2rem; background: linear-gradient(transparent 40%, #101426), url("https://commons.wikimedia.org/wiki/Special:FilePath/Torii%20path%20with%20lantern%20at%20Fushimi%20Inari%20Taisha%20Shrine%2C%20Kyoto%2C%20Japan.jpg?width=1600") center/cover; text-shadow: 0 2px 8px black; }
+    h1 { margin: 0; font-size: 3rem; line-height: 1.1; }
+    nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; padding: 1rem; }
+    a { color: #ff8a80; }
+    main { max-width: 800px; margin: 0 auto; padding: 0 1.5rem 3rem; }
+    h2 { color: #ff6f66; border-bottom: 2px solid #d7443e; margin-top: 3rem; }
+    img { width: 100%; height: 340px; object-fit: cover; border-radius: 14px; }
+    footer { text-align: center; font-size: .8rem; padding: 2rem 1rem; }
   </style>
 </head>
 <body>
-  <h1>Le Japon de l'intérieur</h1>
-  <div class="underline"></div>
-  <p class="subtitle">La culture, vue de l'intérieur</p>
-  <p>Traditions, codes sociaux, vie de tous les jours : découvre le Japon comme les Japonais le vivent.</p>
+  <header>
+    <h1>Guide de voyage au Japon</h1>
+    <p>Les incontournables et les coins plus calmes.</p>
+  </header>
+
+  <nav>
+    <a href="#voir">Incontournables</a>
+    <a href="#quartiers">Quartiers calmes</a>
+    <a href="#pratique">Infos pratiques</a>
+  </nav>
+
+  <main>
+    <h2 id="voir">Les incontournables</h2>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%2C%20Kyoto%2C%20November%202016%20-01.jpg?width=1200" alt="Temple Kiyomizu-dera à Kyoto">
+    <p><b>Kyoto :</b> le temple Kiyomizu-dera et les milliers de portes rouges de Fushimi Inari.</p>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/20181111%20Itsukushima%20Shrine%20torii-2.jpg?width=1200" alt="Grande porte du sanctuaire d'Itsukushima">
+    <p><b>Miyajima :</b> la grande porte du sanctuaire d'Itsukushima, les pieds dans l'eau à marée haute.</p>
+    <p><b>Tokyo :</b> Shibuya, Asakusa et son temple Senso-ji. <b>Osaka :</b> Dotonbori et sa cuisine de rue.</p>
+
+    <h2 id="quartiers">Les beaux quartiers plus calmes</h2>
+    <p><b>Yanaka (Tokyo) :</b> vieilles rues, petits temples et ambiance d'autrefois.</p>
+    <p><b>Kagurazaka (Tokyo) :</b> ruelles pavées et restaurants discrets.</p>
+    <p><b>Nakazakicho (Osaka) :</b> vieilles maisons transformées en cafés et boutiques.</p>
+    <p><b>Fushimi (Kyoto) :</b> le quartier du saké, avec ses canaux et ses maisons en bois.</p>
+
+    <h2 id="pratique">Infos pratiques</h2>
+    <p><b>Quand partir :</b> au printemps ou en automne.</p>
+    <p><b>Transports :</b> une carte Suica ou Icoca, et le Shinkansen entre les grandes villes.</p>
+    <p><b>Avant de partir :</b> vérifie les règles d'entrée sur France Diplomatie.</p>
+  </main>
+
+  <footer>
+    Photos Wikimedia Commons (auteurs et licences) :
+    <a href="https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg">Fushimi Inari</a>,
+    <a href="https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg">Kiyomizu-dera</a>,
+    <a href="https://commons.wikimedia.org/wiki/File:20181111_Itsukushima_Shrine_torii-2.jpg">Itsukushima</a>
+  </footer>
 </body>
 </html>
