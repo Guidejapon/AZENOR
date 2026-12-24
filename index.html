@@ -6,81 +6,80 @@
 <title>Japon Néon</title>
 <style>
 @import url("https://fonts.googleapis.com/css2?family=Monoton&family=Poppins:wght@300;600&display=swap");
-body{margin:0;background:#07040f;color:#f2eaff;font:300 17px/1.8 Poppins,Arial,sans-serif}
+body{margin:0;background:#07040f;color:#f2eaff;font:300 16px/1.7 Poppins,Arial,sans-serif}
 header{min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#07040f55,#07040f),url("https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawago.jpg?width=1600") center/cover}
 h1{font:400 3.6rem/1.3 Monoton,cursive;text-shadow:0 0 8px #ff2bd6,0 0 30px #ff2bd6}
 h2{margin:0;color:#00f0ff;text-shadow:0 0 12px #00f0ff}
-h3{color:#ff6ee0;margin-bottom:0}
-main{max-width:900px;margin:auto;padding:1rem}
-details{border:2px solid #ff2bd6;border-radius:18px;padding:1.2rem;margin:1.5rem 0;background:#120a24;box-shadow:0 0 18px #ff2bd677}
+h3{color:#ff6ee0;margin:.5rem 1rem 0}
+main{max-width:1100px;margin:auto;padding:1rem}
+details{border:2px solid #ff2bd6;border-radius:18px;padding:1.2rem;margin:1.5rem 0;box-shadow:0 0 18px #ff2bd677}
 details[open]{border-color:#00f0ff;box-shadow:0 0 24px #00f0ff88}
 summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-.btn{display:inline-block;margin-top:.5rem;border:2px solid #00f0ff;border-radius:30px;padding:.2rem 1.4rem;font-weight:600;color:#00f0ff}
+.btn{display:inline-block;border:2px solid #00f0ff;border-radius:30px;padding:.2rem 1.4rem;color:#00f0ff;font-weight:600}
 .btn::after{content:"Découvrir ▸"}
 details[open] .btn::after{content:"Fermer ✕"}
-img{width:100%;height:340px;object-fit:cover;border-radius:12px;margin-top:1rem}
-footer{text-align:center;font-size:.75rem;padding:2rem 1rem}
-a{color:#ff6ee0}
+.grille{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:1rem}
+article{background:#160d2d;border-radius:14px;overflow:hidden}
+article p{margin:.3rem 1rem 1rem}
+img{width:100%;height:200px;object-fit:cover;display:block}
+footer{text-align:center;font-size:.8rem;padding:2rem 1rem}
 </style>
 </head>
 <body>
 <header><h1>JAPON<br>NÉON</h1></header>
-<main>
+<main></main>
+<footer>Photos : Wikipédia et Wikimedia Commons. Clique sur une photo pour voir sa page.</footer>
 
-<details>
-<summary><h2>Les incontournables</h2><span class="btn"></span></summary>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Mt%2CFuji%202007%20Winter%2028000Ft.JPG?width=1200" alt="Mont Fuji">
-<h3>Mont Fuji</h3><p>Le symbole du Japon, 3 776 mètres. On le voit très bien depuis le lac Kawaguchi.</p>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Torii%20path%20with%20lantern%20at%20Fushimi%20Inari%20Taisha%20Shrine%2C%20Kyoto%2C%20Japan.jpg?width=1200" alt="Fushimi Inari">
-<h3>Fushimi Inari</h3><p>Des milliers de portes rouges dans la forêt de Kyoto.</p>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizu-dera%2C%20Kyoto%2C%20November%202016%20-01.jpg?width=1200" alt="Kiyomizu-dera">
-<h3>Kiyomizu-dera</h3><p>Un temple perché qui domine Kyoto.</p>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/20181111%20Itsukushima%20Shrine%20torii-2.jpg?width=1200" alt="Miyajima">
-<h3>Miyajima</h3><p>Une grande porte rouge qui semble flotter à marée haute.</p>
-</details>
-
-<details>
-<summary><h2>Les trésors cachés</h2><span class="btn"></span></summary>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gassho-zukuri%20farmhouse-01.jpg?width=1200" alt="Shirakawa-go">
-<h3>Shirakawa-go</h3><p>Des maisons aux grands toits de chaume, faits pour la neige.</p>
-<h3>Ine</h3><p>Un village de pêcheurs aux maisons posées au bord de l'eau.</p>
-<h3>Ginzan Onsen</h3><p>Bains chauds, auberges en bois et lampadaires sur la neige.</p>
-<h3>Onomichi</h3><p>Escaliers, temples, chats et vue sur la mer.</p>
-</details>
-
-<details>
-<summary><h2>Les voitures japonaises</h2><span class="btn"></span></summary>
-<img loading="lazy" src="https://commons.wikimedia.org/wiki/Special:FilePath/1996%20Nissan%20Skyline%20GT-R%20V-Spec%20LM%20Limited%20in%20Champion%20Blue%2C%20front%20left.jpg?width=1200" alt="Nissan Skyline GT-R bleue">
-<h3>Nissan Skyline GT-R</h3><p>Surnommée « Godzilla », c'est une légende de la course.</p>
-<h3>Toyota Supra</h3><p>Célèbre pour son moteur solide et les films Fast and Furious.</p>
-<h3>Mazda RX-7</h3><p>Connue pour son moteur rotatif, très particulier.</p>
-<h3>Honda NSX</h3><p>Une sportive légère et précise, mise au point avec l'aide d'Ayrton Senna.</p>
-</details>
-
-<details>
-<summary><h2>La cuisine</h2><span class="btn"></span></summary>
-<h3>Ramen</h3><p>Un bol de nouilles dans un bouillon chaud.</p>
-<h3>Okonomiyaki</h3><p>Une sorte de galette salée cuite sur une plaque.</p>
-<h3>Onigiri</h3><p>Des boules de riz, parfaites à emporter.</p>
-</details>
-
-<details>
-<summary><h2>La culture</h2><span class="btn"></span></summary>
-<h3>Politesse</h3><p>On s'incline pour saluer et on enlève ses chaussures à la maison.</p>
-<h3>Hanami</h3><p>Des pique-niques sous les cerisiers en fleurs.</p>
-<h3>Manga et anime</h3><p>Le quartier d'Akihabara, à Tokyo, est le paradis des fans.</p>
-</details>
-
-</main>
-<footer>Photos Wikimedia Commons (auteurs et licences) :
-<a href="https://commons.wikimedia.org/wiki/File:Shirakawago.jpg">village</a>,
-<a href="https://commons.wikimedia.org/wiki/File:Mt,Fuji_2007_Winter_28000Ft.JPG">Fuji</a>,
-<a href="https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg">Fushimi</a>,
-<a href="https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg">Kiyomizu</a>,
-<a href="https://commons.wikimedia.org/wiki/File:20181111_Itsukushima_Shrine_torii-2.jpg">Itsukushima</a>,
-<a href="https://commons.wikimedia.org/wiki/File:Gassho-zukuri_farmhouse-01.jpg">ferme</a>,
-<a href="https://commons.wikimedia.org/wiki/File:1996_Nissan_Skyline_GT-R_V-Spec_LM_Limited_in_Champion_Blue,_front_left.jpg">Skyline</a>
-</footer>
-</body>
-</html>
+<script>
+const rubriques = {
+"Les incontournables":[
+["Mont Fuji","Mount Fuji","Le symbole du Japon, 3 776 mètres."],
+["Fushimi Inari","Fushimi Inari-taisha","Des milliers de portes rouges dans la forêt."],
+["Kiyomizu-dera","Kiyomizu-dera","Un temple perché qui domine Kyoto."],
+["Miyajima","Itsukushima Shrine","Une porte rouge qui semble flotter."],
+["Nara","Tōdai-ji","Un immense bouddha et des daims tout près."],
+["Shibuya","Shibuya Crossing","Le célèbre carrefour de Tokyo."],
+["Kamakura","Kōtoku-in","Un grand bouddha en plein air."],
+["Château d'Himeji","Himeji Castle","Un grand château blanc."]],
+"Les trésors cachés":[
+["Shirakawa-go","Shirakawa, Gifu (village)","De grands toits de chaume."],
+["Ine","Ine, Kyoto","Des maisons de pêcheurs sur l'eau."],
+["Ginzan Onsen","Ginzan Onsen","Bains chauds sous la neige."],
+["Onomichi","Onomichi","Escaliers, temples et mer."],
+["Yakushima","Yakushima","Une île aux forêts très anciennes."],
+["Naoshima","Naoshima, Kagawa","L'île de l'art."],
+["Takayama","Takayama, Gifu","Une vieille ville en bois."],
+["Cascade de Nachi","Nachi Falls","133 mètres de chute d'eau."]],
+"Les voitures de légende":[
+["Skyline GT-R","Nissan Skyline GT-R","Surnommée Godzilla."],
+["Toyota 2000GT","Toyota 2000GT","Une sportive rare des années 60."],
+["Toyota Supra","Toyota Supra","La star de Fast and Furious."],
+["Toyota AE86","Toyota AE86","La voiture d'Initial D."],
+["Mazda RX-7","Mazda RX-7","Le moteur rotatif."],
+["Mazda 787B","Mazda 787B","Victoire au Mans en 1991."],
+["Honda NSX","Honda NSX","La précision à la japonaise."],
+["Honda S2000","Honda S2000","Un moteur qui adore monter dans les tours."],
+["Nissan Silvia","Nissan Silvia","La favorite du drift."],
+["Lexus LFA","Lexus LFA","Un son inoubliable."],
+["Subaru Impreza","Subaru Impreza","Une reine du rallye."],
+["Lancer Evolution","Mitsubishi Lancer Evolution","La grande rivale en rallye."]],
+"La culture auto et les motos":[
+["Drift","Drifting (motorsport)","L'art de glisser en virage."],
+["Kei cars","Kei car","Les mini voitures japonaises."],
+["Itasha","Itasha","Des voitures décorées façon anime."],
+["Dekotora","Dekotora","Des camions lumineux."],
+["Suzuka","Suzuka International Racing Course","Un circuit en forme de 8."],
+["Fuji Speedway","Fuji Speedway","Un circuit au pied du Fuji."],
+["Honda Super Cub","Honda Super Cub","La petite moto la plus vendue au monde."],
+["Honda Monkey","Honda Z series","Une mini moto culte."],
+["Suzuki Hayabusa","Suzuki Hayabusa","Une moto taillée pour la vitesse."]],
+"La cuisine":[
+["Ramen","Ramen","Des nouilles dans un bouillon chaud."],
+["Sushi","Sushi","Du riz vinaigré, souvent avec du poisson."],
+["Udon","Udon","De grosses nouilles moelleuses."],
+["Takoyaki","Takoyaki","Des boulettes au poulpe."],
+["Okonomiyaki","Okonomiyaki","Une galette salée."],
+["Yakitori","Yakitori","Des brochettes de poulet."],
+["Onigiri","Onigiri","Des boules de riz."],
+["Mochi","Mochi","Un gâteau de riz
