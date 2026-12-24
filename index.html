@@ -7,221 +7,87 @@
 <meta name="description" content="AZENOR — Une immersion dans le Japon traditionnel, son histoire, ses régions, ses arts et ses traditions.">
 <title>AZENOR — L'esprit du Japon</title>
 <style>
-:root{
- --ink:#211f1a;--muted:#777064;--paper:#f3efe5;--paper2:#e8e0d1;
- --red:#9f302b;--red2:#76231f;--gold:#b59a69;--line:rgba(48,42,32,.16);
- --serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;
-}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}
-button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}
-.topline{height:5px;background:var(--red)}
-header{position:sticky;top:0;z-index:20;background:rgba(243,239,229,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1220px;margin:auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
-.brand{font-family:var(--serif);font-size:27px;letter-spacing:5px;font-weight:bold}.brand span{color:var(--red)}
-.navlinks{display:flex;gap:25px;align-items:center;font-size:11px;letter-spacing:1.5px;font-weight:bold}
-.navlinks a{padding:9px 0;border-bottom:1px solid transparent}.navlinks a:hover{color:var(--red);border-color:var(--red)}
-.menu{display:none;background:none;border:1px solid var(--line);padding:8px 12px;color:var(--ink)}
-.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:#27251f;color:#fff}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,18,15,.78),rgba(18,18,15,.24)),url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2000&q=85') center 48%/cover}
-.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.25);pointer-events:none}
-.hero-inner{position:relative;z-index:1;max-width:1220px;width:100%;margin:auto;padding:100px 8%}
-.kicker{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#dfc89f}
-.hero h1{font-family:var(--serif);font-size:clamp(58px,10vw,120px);line-height:.95;letter-spacing:2px;font-weight:400;margin:22px 0}
-.hero h1 em{font-style:normal;color:#e0cba6}
-.hero p{max-width:560px;color:#e7e1d6;font-size:17px}
-.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
-.btn{display:inline-block;padding:14px 22px;border:1px solid var(--gold);letter-spacing:1.4px;font-size:10px;font-weight:bold;text-transform:uppercase;transition:.2s}
-.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-2px);background:var(--red2);border-color:var(--red2);color:white}
-.vertical-jp{position:absolute;right:8%;bottom:10%;writing-mode:vertical-rl;font-family:var(--serif);font-size:22px;letter-spacing:8px;color:rgba(255,255,255,.7)}
-section{padding:92px 28px}.wrap{max-width:1160px;margin:auto}
-.section-head{max-width:720px;margin-bottom:38px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--red);font-weight:bold;text-transform:uppercase}
-h2{font-family:var(--serif);font-size:clamp(34px,5vw,55px);line-height:1.1;font-weight:400;margin:12px 0 16px}
-.lead{font-family:var(--serif);font-size:19px;color:#625b50}
-.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
-.intro-photo{min-height:410px;background:url('https://commons.wikimedia.org/wiki/Special:FilePath/Gassho-zukuri%20farmhouse-01.jpg?width=1200') center/cover;border:9px solid #fff;box-shadow:0 16px 45px rgba(35,28,18,.13)}
-.note{border-left:3px solid var(--red);padding:5px 0 5px 20px;color:var(--muted);font-size:13px;margin-top:25px}
-.dark{background:#24231e;color:#f5f0e5}.dark .eyebrow{color:#d6b98a}.dark .lead{color:#d0c8b8}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#fff;border:1px solid var(--line);transition:.25s;overflow:hidden}
-.card:hover{transform:translateY(-5px);box-shadow:0 18px 35px rgba(25,20,12,.12)}
-.card-img{height:220px;background-size:cover;background-position:center}
-.card-body{padding:23px}.card small{color:var(--red);font-weight:bold;letter-spacing:2px;font-size:9px;text-transform:uppercase}
-.card h3{font:28px var(--serif);margin:7px 0}.card p{font-size:13px;color:var(--muted);margin:0 0 15px}
-.text-link{border:0;background:none;color:var(--red);font-weight:bold;font-size:10px;letter-spacing:1.5px;padding:0}
-.text-link:hover{text-decoration:underline}
-.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.feature{background:var(--paper);padding:28px 23px;min-height:190px}
-.feature .symbol{font-size:25px;color:var(--red)}.feature h3{font:23px var(--serif);margin:10px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0}
-.quote{padding:65px 25px;text-align:center;background:var(--paper2)}
-.quote blockquote{max-width:850px;margin:0 auto;font:italic clamp(24px,4vw,39px)/1.35 var(--serif)}
-.quote cite{display:block;margin-top:20px;font:10px var(--sans);letter-spacing:3px;color:var(--red);text-transform:uppercase}
-.searchbar{display:flex;gap:10px;max-width:560px;margin:0 0 30px}
-.searchbar input{flex:1;min-width:0;padding:14px 16px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
-.searchbar input:focus{border-color:var(--red)}
-.tag{display:inline-block;background:var(--paper2);padding:5px 9px;margin:4px 4px 0 0;font-size:10px;color:#655d50}
-footer{background:#171713;color:#d9d2c4;padding:55px 28px 25px}
-.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap}
-footer .brand{color:#fff}footer p{font-size:12px;color:#aaa394;max-width:420px}
-.foot-bottom{max-width:1160px;margin:35px auto 0;border-top:1px solid #444039;padding-top:18px;color:#8f897e;font-size:10px;letter-spacing:1px}
-.modal{display:none;position:fixed;inset:0;z-index:50;background:rgba(15,14,12,.82);padding:20px;overflow:auto}
-.modal.open{display:flex;align-items:flex-start;justify-content:center}
-.modal-box{background:var(--paper);width:min(850px,100%);margin:30px auto;position:relative}
-.modal-head{padding:35px 40px;background:#28251f;color:white}
-.modal-head h2{margin:5px 0;font-size:44px}.modal-content{padding:30px 40px}
-.modal-content h3{font:25px var(--serif);margin:22px 0 5px}
-.close{position:absolute;right:18px;top:18px;background:transparent;border:1px solid #aaa;color:white;padding:8px 12px;font-size:10px;letter-spacing:1px}
-.modal-content p,.modal-content li{font-size:14px;color:#5f594f}
-.no-results{padding:25px;background:#fff;color:var(--muted)}
+:root{--ink:#211f1a;--muted:#777064;--paper:#f3efe5;--paper2:#e8e0d1;--red:#9f302b;--red2:#76231f;--gold:#b59a69;--line:rgba(48,42,32,.16);--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}.topline{height:5px;background:var(--red)}
+header{position:sticky;top:0;z-index:20;background:rgba(243,239,229,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1220px;margin:auto;padding:13px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand-area{display:flex;flex-direction:column;gap:0}.brand{font-family:var(--serif);font-size:27px;letter-spacing:5px;font-weight:bold}.brand span{color:var(--red)}.creator-top{font-size:9px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}
+.navlinks{display:flex;gap:25px;align-items:center;font-size:11px;letter-spacing:1.5px;font-weight:bold}.navlinks a{padding:9px 0;border-bottom:1px solid transparent}.navlinks a:hover{color:var(--red);border-color:var(--red)}.menu{display:none;background:none;border:1px solid var(--line);padding:8px 12px;color:var(--ink)}
+.hero{min-height:690px;display:flex;align-items:center;position:relative;overflow:hidden;background:#27251f;color:#fff}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,18,15,.78),rgba(18,18,15,.24)),url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=2000&q=85') center 48%/cover}.hero:after{content:"";position:absolute;inset:18px;border:1px solid rgba(255,255,255,.25);pointer-events:none}.hero-inner{position:relative;z-index:1;max-width:1220px;width:100%;margin:auto;padding:100px 8%}.kicker{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#dfc89f}.hero h1{font-family:var(--serif);font-size:clamp(58px,10vw,120px);line-height:.95;letter-spacing:2px;font-weight:400;margin:22px 0}.hero h1 em{font-style:normal;color:#e0cba6}.hero p{max-width:560px;color:#e7e1d6;font-size:17px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:14px 22px;border:1px solid var(--gold);letter-spacing:1.4px;font-size:10px;font-weight:bold;text-transform:uppercase;transition:.2s;background:transparent;color:inherit}.btn.primary{background:var(--red);border-color:var(--red);color:white}.btn:hover{transform:translateY(-2px);background:var(--red2);border-color:var(--red2);color:white}.vertical-jp{position:absolute;right:8%;bottom:10%;writing-mode:vertical-rl;font-family:var(--serif);font-size:22px;letter-spacing:8px;color:rgba(255,255,255,.7)}
+section{padding:92px 28px}.wrap{max-width:1160px;margin:auto}.section-head{max-width:720px;margin-bottom:38px}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--red);font-weight:bold;text-transform:uppercase}h2{font-family:var(--serif);font-size:clamp(34px,5vw,55px);line-height:1.1;font-weight:400;margin:12px 0 16px}.lead{font-family:var(--serif);font-size:19px;color:#625b50}.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.intro-photo{min-height:410px;background:url('https://commons.wikimedia.org/wiki/Special:FilePath/Gassho-zukuri%20farmhouse-01.jpg?width=1200') center/cover;border:9px solid #fff;box-shadow:0 16px 45px rgba(35,28,18,.13)}.note{border-left:3px solid var(--red);padding:5px 0 5px 20px;color:var(--muted);font-size:13px;margin-top:25px}.dark{background:#24231e;color:#f5f0e5}.dark .eyebrow{color:#d6b98a}.dark .lead{color:#d0c8b8}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid var(--line);transition:.25s;overflow:hidden;color:var(--ink)}.card:hover{transform:translateY(-5px);box-shadow:0 18px 35px rgba(25,20,12,.12)}.card-img{height:220px;background-size:cover;background-position:center}.card-body{padding:23px}.card small{color:var(--red);font-weight:bold;letter-spacing:2px;font-size:9px;text-transform:uppercase}.card h3{font:28px var(--serif);margin:7px 0}.card p{font-size:13px;color:var(--muted);margin:0 0 15px}.text-link{border:0;background:none;color:var(--red);font-weight:bold;font-size:10px;letter-spacing:1.5px;padding:0}.text-link:hover{text-decoration:underline}
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.feature{background:var(--paper);padding:28px 23px;min-height:190px}.feature .symbol{font-size:25px;color:var(--red)}.feature h3{font:23px var(--serif);margin:10px 0 5px}.feature p{font-size:12px;color:var(--muted);margin:0}.quote{padding:65px 25px;text-align:center;background:var(--paper2)}.quote blockquote{max-width:850px;margin:0 auto;font:italic clamp(24px,4vw,39px)/1.35 var(--serif)}.quote cite{display:block;margin-top:20px;font:10px var(--sans);letter-spacing:3px;color:var(--red);text-transform:uppercase}
+.searchbar{display:flex;gap:10px;max-width:560px;margin:0 0 30px}.searchbar input{flex:1;min-width:0;padding:14px 16px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}.searchbar input:focus{border-color:var(--red)}.tag{display:inline-block;background:var(--paper2);padding:5px 9px;margin:4px 4px 0 0;font-size:10px;color:#655d50}
+footer{background:#171713;color:#d9d2c4;padding:55px 28px 25px}.footer-inner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap}footer .brand{color:#fff}footer p{font-size:12px;color:#aaa394;max-width:420px}.foot-bottom{max-width:1160px;margin:35px auto 0;border-top:1px solid #444039;padding-top:18px;color:#8f897e;font-size:10px;letter-spacing:1px;line-height:2}
+.modal{display:none;position:fixed;inset:0;z-index:50;background:rgba(15,14,12,.82);padding:20px;overflow:auto}.modal.open{display:flex;align-items:flex-start;justify-content:center}.modal-box{background:var(--paper);width:min(850px,100%);margin:30px auto;position:relative}.modal-head{padding:35px 40px;background:#28251f;color:white}.modal-head h2{margin:5px 0;font-size:44px}.modal-content{padding:30px 40px}.modal-content h3{font:25px var(--serif);margin:22px 0 5px}.close{position:absolute;right:18px;top:18px;background:transparent;border:1px solid #aaa;color:white;padding:8px 12px;font-size:10px;letter-spacing:1px}.modal-content p,.modal-content li{font-size:14px;color:#5f594f}.no-results{padding:25px;background:#fff;color:var(--muted)}
 @media(max-width:850px){.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--paper);padding:20px 28px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.show{display:flex}.menu{display:block}.intro-grid{grid-template-columns:1fr}.intro-photo{min-height:330px}.cards{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.vertical-jp{display:none}}
-@media(max-width:560px){.nav{padding:12px 18px}.brand{font-size:23px}.hero{min-height:610px}.hero-inner{padding:80px 9%}.hero p{font-size:15px}section{padding:65px 19px}.cards{grid-template-columns:1fr}.card-img{height:235px}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:20px 15px;min-height:175px}.modal{padding:8px}.modal-head,.modal-content{padding:27px 22px}.modal-head h2{font-size:34px}.footer-inner{display:block}}
+@media(max-width:560px){.nav{padding:12px 18px}.brand{font-size:23px}.hero{min-height:610px}.hero-inner{padding:80px 9%}.hero p{font-size:15px}section{padding:65px 19px}.cards{grid-template-columns:1fr}.card-img{height:235px}.feature-grid{grid-template-columns:1fr 1fr}.feature{padding:20px 15px;min-height:175px}.modal{padding:8px}.modal-head,.modal-content{padding:27px 22px}.modal-head h2{font-size:34px}.footer-inner{display:block}.creator-top{font-size:8px}}
 </style>
 </head>
 <body>
 <div class="topline"></div>
-<header>
- <div class="nav">
-  <a class="brand" href="#accueil" aria-label="AZENOR accueil">AZENOR<span>.</span></a>
-  <nav class="navlinks" id="navlinks">
-   <a href="#accueil">ACCUEIL</a><a href="#esprit">L'ESPRIT DU JAPON</a><a href="#regions">RÉGIONS</a><a href="#culture">CULTURE</a><a href="#encyclopedie">ENCYCLOPÉDIE</a><a href="#apropos">À PROPOS</a>
-  </nav>
-  <button class="menu" id="menuBtn" aria-label="Ouvrir le menu">MENU ☰</button>
- </div>
-</header>
-
+<header><div class="nav">
+ <div class="brand-area"><a class="brand" href="#accueil" aria-label="AZENOR accueil">AZENOR<span>.</span></a><span class="creator-top">Créé par Erik Mhadji</span></div>
+ <nav class="navlinks" id="navlinks"><a href="#accueil">ACCUEIL</a><a href="#esprit">L'ESPRIT DU JAPON</a><a href="#regions">RÉGIONS</a><a href="#culture">CULTURE</a><a href="#encyclopedie">ENCYCLOPÉDIE</a><a href="#apropos">À PROPOS</a></nav>
+ <button class="menu" id="menuBtn" aria-label="Ouvrir le menu">MENU ☰</button>
+</div></header>
 <main>
-<section class="hero" id="accueil">
- <div class="hero-inner">
-  <div class="kicker">AZENOR présente · Voyage au Japon</div>
-  <h1>Le Japon,<br><em>entre deux mondes.</em></h1>
-  <p>Des villages de montagne aux anciennes capitales, des jardins silencieux aux grandes avenues, partez à la rencontre d'un pays où le patrimoine continue de vivre.</p>
-  <div class="actions"><a class="btn primary" href="#regions">Explorer le Japon</a><a class="btn" href="#encyclopedie">Ouvrir l'encyclopédie</a></div>
- </div>
- <div class="vertical-jp">日本の心 · L'ESPRIT DU JAPON</div>
-</section>
-
-<section id="esprit">
- <div class="wrap intro-grid">
-  <div>
-   <div class="eyebrow">Une culture, des siècles d'histoire</div>
-   <h2>Un pays façonné par le temps.</h2>
-   <p class="lead">Le Japon est un archipel de contrastes, où les paysages, les saisons et les traditions occupent une place essentielle.</p>
-   <p>Des maisons traditionnelles aux sanctuaires shinto, des châteaux féodaux aux jardins soigneusement composés, chaque région possède une identité singulière. Les pratiques anciennes coexistent avec une société contemporaine en constante évolution.</p>
-   <p>AZENOR vous propose une exploration claire et progressive de cette richesse : comprendre les lieux, découvrir les coutumes et replacer chaque élément dans son histoire.</p>
-   <div class="note">Une invitation à découvrir le Japon avec curiosité, respect et attention aux cultures locales.</div>
-  </div>
-  <div class="intro-photo" role="img" aria-label="Maison traditionnelle japonaise de style gassho-zukuri"></div>
- </div>
-</section>
-
-<section class="dark" id="regions">
- <div class="wrap">
-  <div class="section-head"><div class="eyebrow">Du nord au sud</div><h2>Les régions à découvrir</h2><p class="lead">Chaque territoire raconte une autre facette du Japon.</p></div>
-  <div class="cards" id="regionCards">
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Capitale · Kantō</small><h3>Tokyo</h3><p>Une métropole immense où quartiers modernes, sanctuaires et jardins se côtoient.</p><button class="text-link" data-topic="tokyo">DÉCOUVRIR →</button></div></article>
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Ancienne capitale · Kansai</small><h3>Kyoto</h3><p>Temples, jardins, quartiers historiques et artisanat traditionnel.</p><button class="text-link" data-topic="kyoto">DÉCOUVRIR →</button></div></article>
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Région du Kansai</small><h3>Osaka</h3><p>Une ville connue pour sa convivialité, son histoire marchande et sa cuisine.</p><button class="text-link" data-topic="osaka">DÉCOUVRIR →</button></div></article>
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Nord du Japon</small><h3>Hokkaido</h3><p>De vastes espaces naturels, des montagnes, des lacs et des hivers enneigés.</p><button class="text-link" data-topic="hokkaido">DÉCOUVRIR →</button></div></article>
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Mer intérieure de Seto</small><h3>Hiroshima</h3><p>Un lieu de mémoire, de reconstruction et de découverte culturelle.</p><button class="text-link" data-topic="hiroshima">DÉCOUVRIR →</button></div></article>
-   <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Région de Chūbu</small><h3>Shirakawa-go</h3><p>Un village de montagne célèbre pour ses maisons au toit de chaume.</p><button class="text-link" data-topic="shirakawago">DÉCOUVRIR →</button></div></article>
-  </div>
- </div>
-</section>
-
+<section class="hero" id="accueil"><div class="hero-inner"><div class="kicker">AZENOR présente · Voyage au Japon</div><h1>Le Japon,<br><em>entre deux mondes.</em></h1><p>Des villages de montagne aux anciennes capitales, des jardins silencieux aux grandes avenues, partez à la rencontre d'un pays où le patrimoine continue de vivre.</p><div class="actions"><a class="btn primary" href="#regions">Explorer le Japon</a><a class="btn" href="#encyclopedie">Ouvrir l'encyclopédie</a></div></div><div class="vertical-jp">日本の心 · L'ESPRIT DU JAPON</div></section>
+<section id="esprit"><div class="wrap intro-grid"><div><div class="eyebrow">Une culture, des siècles d'histoire</div><h2>Un pays façonné par le temps.</h2><p class="lead">Le Japon est un archipel de contrastes, où les paysages, les saisons et les traditions occupent une place essentielle.</p><p>Des maisons traditionnelles aux sanctuaires shinto, des châteaux féodaux aux jardins soigneusement composés, chaque région possède une identité singulière. Les pratiques anciennes coexistent avec une société contemporaine en constante évolution.</p><p>AZENOR vous propose une exploration claire et progressive de cette richesse : comprendre les lieux, découvrir les coutumes et replacer chaque élément dans son histoire.</p><div class="note">Une invitation à découvrir le Japon avec curiosité, respect et attention aux cultures locales.</div></div><div class="intro-photo" role="img" aria-label="Maison traditionnelle japonaise de style gassho-zukuri"></div></div></section>
+<section class="dark" id="regions"><div class="wrap"><div class="section-head"><div class="eyebrow">Du nord au sud</div><h2>Les régions à découvrir</h2><p class="lead">Chaque territoire raconte une autre facette du Japon.</p></div><div class="cards">
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Capitale · Kantō</small><h3>Tokyo</h3><p>Une métropole immense où quartiers modernes, sanctuaires et jardins se côtoient.</p><button class="text-link" data-topic="tokyo">DÉCOUVRIR →</button></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Ancienne capitale · Kansai</small><h3>Kyoto</h3><p>Temples, jardins, quartiers historiques et artisanat traditionnel.</p><button class="text-link" data-topic="kyoto">DÉCOUVRIR →</button></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1590559899731-a382839e5549?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Région du Kansai</small><h3>Osaka</h3><p>Une ville connue pour sa convivialité, son histoire marchande et sa cuisine.</p><button class="text-link" data-topic="osaka">DÉCOUVRIR →</button></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Nord du Japon</small><h3>Hokkaido</h3><p>De vastes espaces naturels, des montagnes, des lacs et des hivers enneigés.</p><button class="text-link" data-topic="hokkaido">DÉCOUVRIR →</button></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Mer intérieure de Seto</small><h3>Hiroshima</h3><p>Un lieu de mémoire, de reconstruction et de découverte culturelle.</p><button class="text-link" data-topic="hiroshima">DÉCOUVRIR →</button></div></article>
+<article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=900&q=80')"></div><div class="card-body"><small>Région de Chūbu</small><h3>Shirakawa-go</h3><p>Un village de montagne célèbre pour ses maisons au toit de chaume.</p><button class="text-link" data-topic="shirakawago">DÉCOUVRIR →</button></div></article>
+</div></div></section>
 <div class="quote"><blockquote>« Comprendre un lieu, c'est aussi prendre le temps d'observer ce qui le rend unique. »</blockquote><cite>AZENOR · L'esprit du Japon</cite></div>
-
-<section id="culture">
- <div class="wrap">
-  <div class="section-head"><div class="eyebrow">Patrimoine et vie quotidienne</div><h2>Les grands univers du Japon</h2><p class="lead">Des repères pour mieux comprendre la culture japonaise.</p></div>
-  <div class="feature-grid">
-   <div class="feature"><div class="symbol">⛩</div><h3>Spiritualité</h3><p>Shinto, bouddhisme, sanctuaires, temples et pratiques spirituelles.</p></div>
-   <div class="feature"><div class="symbol">🏯</div><h3>Architecture</h3><p>Maisons traditionnelles, châteaux, jardins, portes et matériaux.</p></div>
-   <div class="feature"><div class="symbol">🍵</div><h3>Arts & artisanat</h3><p>Cérémonie du thé, céramique, calligraphie, origami et textiles.</p></div>
-   <div class="feature"><div class="symbol">🌸</div><h3>Les saisons</h3><p>Sakura, momiji, festivals saisonniers et rapport à la nature.</p></div>
-   <div class="feature"><div class="symbol">🍜</div><h3>Gastronomie</h3><p>Washoku, ramen, sushi, cuisine régionale et habitudes à table.</p></div>
-   <div class="feature"><div class="symbol">🎎</div><h3>Fêtes & coutumes</h3><p>Matsuri, Nouvel An, cérémonies et règles de vie collective.</p></div>
-   <div class="feature"><div class="symbol">📜</div><h3>Histoire</h3><p>Des périodes anciennes à l'époque contemporaine.</p></div>
-   <div class="feature"><div class="symbol">🗾</div><h3>Géographie</h3><p>Les quatre grandes îles, les régions, les montagnes et les volcans.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="dark" id="encyclopedie">
- <div class="wrap">
-  <div class="section-head"><div class="eyebrow">Apprendre et explorer</div><h2>L'encyclopédie AZENOR</h2><p class="lead">Recherchez un thème et ouvrez une fiche pour commencer votre découverte.</p></div>
-  <div class="searchbar"><input id="searchInput" type="search" placeholder="Rechercher : samouraïs, Kyoto, sakura..." aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" id="searchBtn">Rechercher</button></div>
-  <div id="encyclopediaResults" class="cards"></div>
- </div>
-</section>
-
-<section id="apropos">
- <div class="wrap intro-grid">
-  <div><div class="eyebrow">Notre identité</div><h2>AZENOR, l'esprit du Japon.</h2><p class="lead">Un projet de découverte consacré au patrimoine, aux paysages et à la culture japonaise.</p><p>AZENOR a pour ambition de rendre la découverte du Japon accessible et passionnante. Le site rassemble des contenus introductifs, des repères historiques et des pistes pour approfondir chaque sujet.</p><p>Les informations pratiques de voyage — horaires, tarifs, accès et conditions d'entrée — peuvent évoluer. Elles doivent être vérifiées auprès des organismes et sites officiels avant tout déplacement.</p></div>
-  <div><div class="eyebrow">Notre devise</div><h2 style="font-size:42px">日本の心</h2><p class="lead">L'esprit du Japon</p><p>Observer. Comprendre. Explorer.</p><span class="tag">HISTOIRE</span><span class="tag">CULTURE</span><span class="tag">PATRIMOINE</span><span class="tag">VOYAGE</span></div>
- </div>
-</section>
+<section id="culture"><div class="wrap"><div class="section-head"><div class="eyebrow">Patrimoine et vie quotidienne</div><h2>Les grands univers du Japon</h2><p class="lead">Des repères pour mieux comprendre la culture japonaise.</p></div><div class="feature-grid">
+<div class="feature"><div class="symbol">⛩</div><h3>Spiritualité</h3><p>Shinto, bouddhisme, sanctuaires, temples et pratiques spirituelles.</p></div><div class="feature"><div class="symbol">🏯</div><h3>Architecture</h3><p>Maisons traditionnelles, châteaux, jardins, portes et matériaux.</p></div><div class="feature"><div class="symbol">🍵</div><h3>Arts & artisanat</h3><p>Cérémonie du thé, céramique, calligraphie, origami et textiles.</p></div><div class="feature"><div class="symbol">🌸</div><h3>Les saisons</h3><p>Sakura, momiji, festivals saisonniers et rapport à la nature.</p></div><div class="feature"><div class="symbol">🍜</div><h3>Gastronomie</h3><p>Washoku, ramen, sushi, cuisine régionale et habitudes à table.</p></div><div class="feature"><div class="symbol">🎎</div><h3>Fêtes & coutumes</h3><p>Matsuri, Nouvel An, cérémonies et règles de vie collective.</p></div><div class="feature"><div class="symbol">📜</div><h3>Histoire</h3><p>Des périodes anciennes à l'époque contemporaine.</p></div><div class="feature"><div class="symbol">🗾</div><h3>Géographie</h3><p>Les quatre grandes îles, les régions, les montagnes et les volcans.</p></div>
+</div></div></section>
+<section class="dark" id="encyclopedie"><div class="wrap"><div class="section-head"><div class="eyebrow">Apprendre et explorer</div><h2>L'encyclopédie AZENOR</h2><p class="lead">Recherchez un thème et ouvrez une fiche pour commencer votre découverte.</p></div><div class="searchbar"><input id="searchInput" type="search" placeholder="Rechercher : samouraïs, Kyoto, sakura..." aria-label="Rechercher dans l'encyclopédie"><button class="btn primary" id="searchBtn">Rechercher</button></div><div id="encyclopediaResults" class="cards"></div></div></section>
+<section id="apropos"><div class="wrap intro-grid"><div><div class="eyebrow">Notre identité</div><h2>AZENOR, l'esprit du Japon.</h2><p class="lead">Un projet de découverte consacré au patrimoine, aux paysages et à la culture japonaise.</p><p>AZENOR a pour ambition de rendre la découverte du Japon accessible et passionnante. Le site rassemble des contenus introductifs, des repères historiques et des pistes pour approfondir chaque sujet.</p><p>Les informations pratiques de voyage — horaires, tarifs, accès et conditions d'entrée — peuvent évoluer. Elles doivent être vérifiées auprès des organismes et sites officiels avant tout déplacement.</p></div><div><div class="eyebrow">Notre devise</div><h2 style="font-size:42px">日本の心</h2><p class="lead">L'esprit du Japon</p><p>Observer. Comprendre. Explorer.</p><span class="tag">HISTOIRE</span><span class="tag">CULTURE</span><span class="tag">PATRIMOINE</span><span class="tag">VOYAGE</span></div></div></section>
 </main>
-
-<footer>
- <div class="footer-inner"><div><a class="brand" href="#accueil">AZENOR<span>.</span></a><p>L'esprit du Japon. Une exploration du patrimoine, des régions et de la culture japonaise.</p></div><div><div class="eyebrow">Explorer</div><p><a href="#regions">Régions</a> · <a href="#culture">Culture</a> · <a href="#encyclopedie">Encyclopédie</a></p></div></div>
- <div class="foot-bottom">© <span id="year"></span> AZENOR. TOUS DROITS RÉSERVÉS.</div>
-</footer>
-
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
- <div class="modal-box"><button class="close" id="closeModal">FERMER ✕</button><div class="modal-head"><div class="eyebrow">AZENOR · Fiche découverte</div><h2 id="modalTitle"></h2><div id="modalSubtitle"></div></div><div class="modal-content" id="modalBody"></div></div>
-</div>
-
+<footer><div class="footer-inner"><div><a class="brand" href="#accueil">AZENOR<span>.</span></a><p>L'esprit du Japon. Une exploration du patrimoine, des régions et de la culture japonaise.</p></div><div><div class="eyebrow">Explorer</div><p><a href="#regions">Régions</a> · <a href="#culture">Culture</a> · <a href="#encyclopedie">Encyclopédie</a></p></div></div><div class="foot-bottom">© <span id="year"></span> AZENOR. TOUS DROITS RÉSERVÉS.<br>Créé et développé par Erik Mhadji.</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="close" id="closeModal">FERMER ✕</button><div class="modal-head"><div class="eyebrow">AZENOR · Fiche découverte</div><h2 id="modalTitle"></h2><div id="modalSubtitle"></div></div><div class="modal-content" id="modalBody"></div></div></div>
 <script>
-const fiches = {
- tokyo:{title:"Tokyo · 東京",sub:"La capitale japonaise",sections:[["Présentation","Tokyo est la capitale du Japon et le cœur d'une vaste aire métropolitaine. La ville rassemble des quartiers très différents, des centres d'affaires aux secteurs résidentiels, des lieux de divertissement aux espaces historiques."],["À découvrir","Shibuya et son célèbre carrefour, Shinjuku et ses gratte-ciel, Asakusa et le temple Sensō-ji, Ueno et ses musées, ainsi que les quartiers d'Akihabara et de Ginza."],["Histoire","La ville s'appelait Edo avant de devenir le siège du pouvoir impérial en 1868. Son développement a été marqué par de grandes transformations urbaines et par plusieurs reconstructions."],["Identité","Tokyo associe culture populaire, gastronomie, architecture contemporaine, jardins, sanctuaires et traditions toujours présentes dans la vie quotidienne."]]},
- kyoto:{title:"Kyoto · 京都",sub:"L'ancienne capitale impériale",sections:[["Présentation","Kyoto fut la capitale impériale du Japon pendant plus d'un millénaire. Elle est réputée pour ses temples bouddhistes, ses sanctuaires shinto, ses jardins et ses quartiers historiques."],["À découvrir","Le quartier de Gion, le sanctuaire Fushimi Inari-taisha, le Kinkaku-ji, le Kiyomizu-dera, Arashiyama et ses paysages de bambous."],["Patrimoine","La ville conserve de nombreux ensembles historiques et savoir-faire artisanaux. Ses paysages culturels témoignent de plusieurs siècles d'histoire japonaise."],["Saisons","Le printemps est associé aux cerisiers en fleurs et l'automne aux feuillages colorés. Ces périodes attirent de nombreux visiteurs."]]},
- osaka:{title:"Osaka · 大阪",sub:"Une grande ville marchande et gourmande",sections:[["Présentation","Osaka est une grande ville de la région du Kansai, historiquement liée au commerce et aux échanges. Elle est souvent associée à une culture culinaire très vivante."],["À découvrir","Le château d'Osaka, Dōtonbori, les quartiers de Namba et Umeda, ainsi que les marchés et rues commerçantes."],["Gastronomie","Parmi les spécialités connues figurent les takoyaki et l'okonomiyaki. La cuisine locale fait partie intégrante de l'identité de la ville."],["Histoire","Le château et le rôle historique de la ville rappellent l'importance d'Osaka dans les périodes de réunification et de développement du Japon."]]},
- hokkaido:{title:"Hokkaido · 北海道",sub:"La grande île du nord",sections:[["Présentation","Hokkaido est la plus septentrionale des quatre grandes îles du Japon. Elle est connue pour ses grands espaces, ses montagnes, ses forêts, ses lacs et ses hivers froids."],["Nature","Le parc national de Daisetsuzan, les zones volcaniques, les lacs et les paysages côtiers illustrent la diversité de l'île."],["Villes","Sapporo est la principale ville de l'île. Hakodate, Otaru et Asahikawa possèdent également des identités régionales marquées."],["Saisons","L'hiver est réputé pour la neige et les activités associées. L'été permet de découvrir les paysages et les espaces naturels."]]},
- hiroshima:{title:"Hiroshima · 広島",sub:"Mémoire, paix et renouveau",sections:[["Présentation","Hiroshima est une ville de l'ouest du Japon, située dans la région du Chūgoku. Elle est devenue un symbole international de mémoire et de paix."],["Lieux de mémoire","Le parc du Mémorial de la Paix et le Dôme de Genbaku invitent au recueillement et à la compréhension de l'histoire."],["Autour de la ville","L'île de Miyajima, connue pour le sanctuaire d'Itsukushima et son grand torii, est l'un des sites culturels les plus célèbres de la région."],["Aujourd'hui","Hiroshima est une ville vivante, universitaire, industrielle et culturelle, tournée vers l'avenir tout en préservant la mémoire."]]},
- shirakawago:{title:"Shirakawa-go · 白川郷",sub:"Un village de montagne et ses maisons traditionnelles",sections:[["Présentation","Shirakawa-go est connu pour ses maisons gasshō-zukuri, dont les grands toits de chaume très inclinés évoquent des mains jointes en prière."],["Architecture","Les toitures sont conçues pour supporter les fortes chutes de neige. Les maisons témoignent d'une adaptation ancienne à l'environnement montagnard."],["Vie locale","Le village est un lieu habité. La préservation du patrimoine dépend du respect des habitants, des règles locales et de l'environnement."],["Patrimoine mondial","Les villages historiques de Shirakawa-go et Gokayama sont inscrits au patrimoine mondial de l'UNESCO."]]},
- history:{title:"Histoire du Japon",sub:"Quelques grandes périodes historiques",sections:[["Périodes anciennes","Les périodes Jōmon, Yayoi et Kofun permettent de comprendre les premières sociétés de l'archipel et la formation progressive d'entités politiques."],["Cour impériale","Les périodes Asuka, Nara et Heian voient se développer l'État, les institutions, les arts de cour et de grandes influences culturelles venues du continent asiatique."],["Pouvoir des guerriers","Les périodes Kamakura, Muromachi et Edo sont marquées par le pouvoir des gouvernements militaires et des familles de samouraïs."],["Japon contemporain","La restauration de Meiji, l'industrialisation, les transformations du XXe siècle et la reconstruction d'après-guerre ont profondément façonné le Japon actuel."]]},
- samurai:{title:"Les samouraïs",sub:"Une classe guerrière de l'histoire japonaise",sections:[["Origines","Les samouraïs se développent comme groupe guerrier au fil de l'histoire médiévale japonaise. Leur rôle et leur statut changent selon les époques."],["Fonctions","Ils servent des seigneurs, participent à l'administration et à la défense des domaines. À l'époque Edo, beaucoup occupent aussi des fonctions bureaucratiques."],["Culture","L'image du samouraï est associée à des valeurs, des récits et des codes de conduite dont les interprétations ont varié au cours du temps."],["Héritage","Les samouraïs occupent une place importante dans la littérature, le théâtre, le cinéma et la culture populaire."]]},
- sakura:{title:"Sakura · Les cerisiers en fleurs",sub:"Un symbole du printemps japonais",sections:[["Hanami","Le hanami est une pratique qui consiste à apprécier les fleurs, notamment les cerisiers, lors de rassemblements dans les parcs et jardins."],["Symbolique","La floraison brève est souvent associée au caractère éphémère de la beauté et au renouvellement des saisons."],["Variétés","Il existe de nombreuses variétés de cerisiers ornementaux, qui ne fleurissent pas toutes au même moment."],["Floraison","La période varie selon la région, l'altitude et les conditions météorologiques de chaque année."]]},
- tea:{title:"La cérémonie du thé",sub:"Un art de l'accueil et de l'attention",sections:[["Chanoyu","La cérémonie japonaise du thé, souvent appelée chanoyu ou sadō, est un art codifié autour de la préparation et du partage du matcha."],["Principes","L'attention portée aux gestes, aux ustensiles, à l'espace et aux invités occupe une place centrale."],["Architecture","La pratique peut se dérouler dans un espace dédié, avec un jardin et un chemin qui préparent à l'expérience."],["Transmission","Des écoles et des maîtres transmettent différentes traditions de la cérémonie du thé."]]},
- shinto:{title:"Le shinto",sub:"Une tradition spirituelle japonaise",sections:[["Repères","Le shinto est un ensemble de pratiques et de croyances liées aux kami, souvent associés à des éléments naturels, des lieux ou des ancêtres."],["Sanctuaires","Les sanctuaires shinto sont des lieux de culte reconnaissables notamment à leurs torii, qui marquent symboliquement l'entrée dans un espace sacré."],["Rituels","Purification, offrandes et fêtes locales font partie de nombreuses pratiques."],["Vie japonaise","Le shinto coexiste au Japon avec d'autres traditions, notamment le bouddhisme, dans une histoire religieuse complexe."]]},
- ramen:{title:"La gastronomie japonaise",sub:"Des cuisines régionales et des savoir-faire",sections:[["Washoku","Le terme washoku désigne la culture alimentaire traditionnelle japonaise, qui valorise notamment la saisonnalité, l'équilibre et la présentation."],["Plats connus","Sushi, ramen, soba, udon, tempura, yakitori, okonomiyaki et de nombreuses spécialités régionales composent une cuisine très diverse."],["Régions","Les ingrédients, les bouillons, les assaisonnements et les techniques varient fortement selon les territoires."],["À table","Les usages peuvent varier selon le contexte. Observer les habitudes locales et respecter les lieux est une bonne manière de découvrir la cuisine."]]}
+const fiches={
+tokyo:{title:"Tokyo · 東京",sub:"La capitale japonaise",sections:[["Présentation","Tokyo est la capitale du Japon et le cœur d'une vaste aire métropolitaine. La ville rassemble des quartiers très différents, des centres d'affaires aux secteurs résidentiels, des lieux de divertissement aux espaces historiques."],["À découvrir","Shibuya et son célèbre carrefour, Shinjuku et ses gratte-ciel, Asakusa et le temple Sensō-ji, Ueno et ses musées, ainsi que les quartiers d'Akihabara et de Ginza."],["Histoire","La ville s'appelait Edo avant de devenir le siège du pouvoir impérial en 1868. Son développement a été marqué par de grandes transformations urbaines et par plusieurs reconstructions."],["Identité","Tokyo associe culture populaire, gastronomie, architecture contemporaine, jardins, sanctuaires et traditions toujours présentes dans la vie quotidienne."]]},
+kyoto:{title:"Kyoto · 京都",sub:"L'ancienne capitale impériale",sections:[["Présentation","Kyoto fut la capitale impériale du Japon pendant plus d'un millénaire. Elle est réputée pour ses temples bouddhistes, ses sanctuaires shinto, ses jardins et ses quartiers historiques."],["À découvrir","Le quartier de Gion, le sanctuaire Fushimi Inari-taisha, le Kinkaku-ji, le Kiyomizu-dera, Arashiyama et ses paysages de bambous."],["Patrimoine","La ville conserve de nombreux ensembles historiques et savoir-faire artisanaux. Ses paysages culturels témoignent de plusieurs siècles d'histoire japonaise."],["Saisons","Le printemps est associé aux cerisiers en fleurs et l'automne aux feuillages colorés. Ces périodes attirent de nombreux visiteurs."]]},
+osaka:{title:"Osaka · 大阪",sub:"Une grande ville marchande et gourmande",sections:[["Présentation","Osaka est une grande ville de la région du Kansai, historiquement liée au commerce et aux échanges. Elle est souvent associée à une culture culinaire très vivante."],["À découvrir","Le château d'Osaka, Dōtonbori, les quartiers de Namba et Umeda, ainsi que les marchés et rues commerçantes."],["Gastronomie","Parmi les spécialités connues figurent les takoyaki et l'okonomiyaki. La cuisine locale fait partie intégrante de l'identité de la ville."],["Histoire","Le château et le rôle historique de la ville rappellent l'importance d'Osaka dans les périodes de réunification et de développement du Japon."]]},
+hokkaido:{title:"Hokkaido · 北海道",sub:"La grande île du nord",sections:[["Présentation","Hokkaido est la plus septentrionale des quatre grandes îles du Japon. Elle est connue pour ses grands espaces, ses montagnes, ses forêts, ses lacs et ses hivers froids."],["Nature","Le parc national de Daisetsuzan, les zones volcaniques, les lacs et les paysages côtiers illustrent la diversité de l'île."],["Villes","Sapporo est la principale ville de l'île. Hakodate, Otaru et Asahikawa possèdent également des identités régionales marquées."],["Saisons","L'hiver est réputé pour la neige et les activités associées. L'été permet de découvrir les paysages et les espaces naturels."]]},
+hiroshima:{title:"Hiroshima · 広島",sub:"Mémoire, paix et renouveau",sections:[["Présentation","Hiroshima est une ville de l'ouest du Japon, située dans la région du Chūgoku. Elle est devenue un symbole international de mémoire et de paix."],["Lieux de mémoire","Le parc du Mémorial de la Paix et le Dôme de Genbaku invitent au recueillement et à la compréhension de l'histoire."],["Autour de la ville","L'île de Miyajima et le sanctuaire d'Itsukushima sont parmi les sites connus de la préfecture."],["Aujourd'hui","Hiroshima est une ville dynamique qui associe mémoire, vie culturelle, gastronomie et activités économiques."]]},
+shirakawago:{title:"Shirakawa-go · 白川郷",sub:"Un village traditionnel de montagne",sections:[["Présentation","Shirakawa-go est un village de montagne de la préfecture de Gifu, connu pour ses maisons traditionnelles gasshō-zukuri."],["Architecture","Les grandes toitures de chaume très pentues sont conçues pour supporter les fortes chutes de neige. Les maisons témoignent d'une adaptation ancienne au climat local."],["Vie locale","Le village conserve un patrimoine bâti et des paysages culturels. Il reste un lieu de vie, et non seulement un site touristique."],["À retenir","Le respect des habitants, des propriétés privées et des règles locales est essentiel lors d'une visite."]]}
 };
-const entries = [
- ["history","Histoire","Des grandes périodes anciennes au Japon contemporain.","HISTOIRE"],
- ["samurai","Samouraïs","Le rôle des guerriers et leur héritage culturel.","HISTOIRE"],
- ["sakura","Sakura","La floraison des cerisiers et le hanami.","NATURE"],
- ["tea","Cérémonie du thé","Un art traditionnel de l'accueil et du geste.","ARTS"],
- ["shinto","Shinto","Sanctuaires, kami et pratiques spirituelles.","SPIRITUALITÉ"],
- ["ramen","Gastronomie","Les cuisines régionales et les plats emblématiques.","GASTRONOMIE"],
- ["shirakawago","Shirakawa-go","Maisons gasshō-zukuri et patrimoine montagnard.","PATRIMOINE"],
- ["kyoto","Kyoto","Temples, jardins et ancienne capitale.","RÉGIONS"]
-];
-function openFicha(key){
- const f=fiches[key]; if(!f)return;
- document.getElementById("modalTitle").textContent=f.title;
- document.getElementById("modalSubtitle").textContent=f.sub;
- document.getElementById("modalBody").innerHTML=f.sections.map(s=>`<h3>${s[0]}</h3><p>${s[1]}</p>`).join("");
- document.getElementById("modal").classList.add("open");document.body.style.overflow="hidden";
-}
-function closeFicha(){document.getElementById("modal").classList.remove("open");document.body.style.overflow=""}
-document.querySelectorAll("[data-topic]").forEach(b=>b.addEventListener("click",()=>openFicha(b.dataset.topic)));
-document.getElementById("closeModal").addEventListener("click",closeFicha);
-document.getElementById("modal").addEventListener("click",e=>{if(e.target.id==="modal")closeFicha()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeFicha()});
+const sujets={
+samourai:{title:"Les samouraïs",sub:"Une classe guerrière de l'histoire japonaise",sections:[["Origines","Les samouraïs se développent comme groupe guerrier au cours de l'époque médiévale japonaise. Leur rôle évolue selon les périodes et les régimes politiques."],["Le bushidō","Le terme bushidō désigne des idées et des codes associés à la conduite des guerriers. Il n'a pas existé sous une forme unique et immuable à toutes les époques."],["Équipement et statut","Les guerriers samouraïs ont utilisé différentes armes, armures et montures selon les siècles. Ils ont aussi occupé des fonctions administratives et politiques."],["Fin de la classe","Les réformes de l'ère Meiji, à partir de 1868, transforment profondément l'ordre social et mettent fin aux privilèges héréditaires des samouraïs."]]},
+sakura:{title:"Les sakura",sub:"Les cerisiers en fleurs",sections:[["Un symbole saisonnier","La floraison des cerisiers est associée au printemps au Japon. Elle évoque notamment le caractère éphémère des saisons et la beauté passagère."],["Hanami","Le hanami est une pratique consistant à admirer les fleurs, souvent lors de rassemblements dans les parcs et jardins."],["Calendrier","La période de floraison varie selon les régions et les conditions météorologiques. Elle commence généralement plus tôt au sud qu'au nord."],["Variétés","Il existe de nombreuses variétés de cerisiers, dont le Somei-yoshino, très répandu dans les lieux de hanami."]]},
+the:{title:"La cérémonie du thé",sub:"L'art du thé japonais",sections:[["Principes","La voie du thé, souvent appelée chanoyu ou sadō, est une pratique codifiée autour de la préparation et du partage du matcha."],["Le lieu","La rencontre peut se dérouler dans une pièce ou un pavillon conçu pour favoriser le calme et l'attention."],["Gestes et objets","Les ustensiles, la disposition de la pièce, les gestes et l'accueil des invités participent à l'expérience."],["Valeurs","Harmonie, respect, pureté et tranquillité sont des notions souvent associées à cette pratique."]]},
+shinto:{title:"Le shinto",sub:"Une tradition spirituelle japonaise",sections:[["Présentation","Le shinto est une tradition religieuse japonaise liée notamment aux kami, aux lieux naturels et aux sanctuaires."],["Les sanctuaires","Les torii marquent souvent l'entrée d'un espace sacré. Les visiteurs peuvent suivre des gestes de purification et de respect."],["Kami","Le terme kami recouvre des puissances ou présences vénérées dans différentes traditions shinto."],["Vie quotidienne","Des fêtes et rites liés aux sanctuaires rythment encore la vie de nombreuses communautés."]]},
+bouddhisme:{title:"Le bouddhisme au Japon",sub:"Écoles, temples et pratiques",sections:[["Arrivée","Le bouddhisme s'implante au Japon à partir du VIe siècle, puis se développe en plusieurs écoles."],["Temples","Les temples bouddhistes sont des lieux de pratique, d'étude, de mémoire et parfois de cérémonie."],["Diversité","Le Japon compte différentes traditions, dont le zen, la Terre pure et le bouddhisme ésotérique."],["Coexistence","Le bouddhisme et le shinto ont souvent coexisté et interagi dans l'histoire japonaise."]]},
+gastronomie:{title:"La gastronomie japonaise",sub:"Une cuisine régionale et saisonnière",sections:[["Washoku","Le washoku désigne la culture alimentaire traditionnelle japonaise, reconnue pour l'importance accordée aux saisons, à l'équilibre et à la présentation."],["Plats connus","Sushi, soba, udon, tempura, ramen, donburi et plats mijotés illustrent la diversité de la cuisine japonaise."],["Régions","Les ingrédients et spécialités changent selon les territoires, les climats et les ressources locales."],["À table","Les habitudes incluent l'usage des baguettes, la présentation de petits plats et des formules de politesse."]]},
+geisha:{title:"Les geiko et maiko",sub:"Les arts traditionnels de Kyoto",sections:[["Terminologie","À Kyoto, les artistes professionnelles sont appelées geiko. Les apprenties sont appelées maiko."],["Arts","Leur formation peut inclure danse, musique, chant, conversation et arts de l'accueil."],["Quartiers","Les quartiers historiques de Kyoto, notamment Gion, sont associés à cette culture artistique."],["Respect","Il est important de respecter la vie privée des artistes et les règles locales dans les quartiers historiques."]]},
+chateau:{title:"Les châteaux japonais",sub:"Architecture et pouvoir féodal",sections:[["Fonctions","Les châteaux servaient de centres militaires, administratifs et politiques."],["Architecture","Tours, remparts, douves et portes répondaient à des fonctions défensives et symboliques."],["Exemples","Himeji, Matsumoto, Hikone et Inuyama comptent parmi les châteaux historiques connus."],["Patrimoine","Certains châteaux ont été restaurés ou reconstruits ; leur histoire architecturale varie selon les sites."]]},
+kimono:{title:"Le kimono",sub:"Un vêtement traditionnel japonais",sections:[["Forme","Le kimono est un vêtement en forme de T, généralement composé de panneaux de tissu assemblés."],["Occasions","Il existe différents styles portés selon l'âge, la saison, le statut et le type d'événement."],["Textiles","La soie, le coton, la laine et les fibres modernes peuvent être utilisés."],["Savoir-faire","Teinture, tissage, motifs et techniques de nouage de l'obi témoignent d'un artisanat varié."]]},
+histoire:{title:"Les grandes périodes de l'histoire japonaise",sub:"Quelques repères chronologiques",sections:[["Périodes anciennes","Jōmon, Yayoi et Kofun permettent de comprendre les premières sociétés de l'archipel et la formation d'entités politiques."],["Époque classique","Nara et Heian voient se développer une cour impériale, une culture écrite et des institutions durables."],["Époque des guerriers","Kamakura, Muromachi et Edo sont marquées par différentes formes de gouvernement militaire."],["Japon moderne","La restauration de Meiji à partir de 1868 transforme profondément les institutions, l'économie et la société."]]},
+fuji:{title:"Le mont Fuji",sub:"Un volcan emblématique",sections:[["Géographie","Le mont Fuji est un volcan situé sur l'île de Honshū, entre les préfectures de Yamanashi et Shizuoka."],["Symbolique","Il occupe une place importante dans l'art, la littérature et les représentations culturelles du Japon."],["Paysages","Le Fuji est associé aux lacs, forêts et localités des régions environnantes."],["Ascension","L'accès aux itinéraires d'ascension est saisonnier et soumis à des règles de sécurité et de réservation qui peuvent évoluer."]]}
+};
+const toutes={...fiches,...sujets};
+const modal=document.getElementById("modal"),title=document.getElementById("modalTitle"),subtitle=document.getElementById("modalSubtitle"),body=document.getElementById("modalBody");
+function ouvrir(id){const f=toutes[id];if(!f)return;title.textContent=f.title;subtitle.textContent=f.sub;body.innerHTML=f.sections.map(s=>`<h3>${s[0]}</h3><p>${s[1]}</p>`).join("");modal.classList.add("open");document.body.style.overflow="hidden"}
+function fermer(){modal.classList.remove("open");document.body.style.overflow=""}
+document.querySelectorAll("[data-topic]").forEach(b=>b.addEventListener("click",()=>ouvrir(b.dataset.topic)));
+document.getElementById("closeModal").addEventListener("click",fermer);
+modal.addEventListener("click",e=>{if(e.target===modal)fermer()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fermer()});
 document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navlinks").classList.toggle("show"));
-document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show")));
-function renderEntries(query=""){
- const target=document.getElementById("encyclopediaResults");
- const q=query.trim().toLocaleLowerCase("fr");
- const filtered=entries.filter(e=>(e[1]+" "+e[2]+" "+e[3]).toLocaleLowerCase("fr").includes(q));
- if(!filtered.length){target.innerHTML='<div class="no-results">Aucun résultat. Essayez un autre mot-clé.</div>';return}
- target.innerHTML=filtered.map(e=>`<article class="card"><div class="card-body"><small>${e[3]}</small><h3>${e[1]}</h3><p>${e[2]}</p><button class="text-link" data-open="${e[0]}">OUVRIR LA FICHE →</button></div></article>`).join("");
- target.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openFicha(b.dataset.open)));
-}
-document.getElementById("searchBtn").addEventListener("click",()=>renderEntries(document.getElementById("searchInput").value));
-document.getElementById("searchInput").addEventListener("input",e=>renderEntries(e.target.value));
-document.getElementById("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")renderEntries(e.target.value)});
+document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("show")));
 document.getElementById("year").textContent=new Date().getFullYear();
-renderEntries();
+const resultats=document.getElementById("encyclopediaResults");
+function rechercher(){const q=document.getElementById("searchInput").value.trim().toLocaleLowerCase("fr");resultats.innerHTML="";const entries=Object.entries(toutes).filter(([id,f])=>(id+" "+f.title+" "+f.sub+" "+f.sections.map(s=>s.join(" ")).join(" ")).toLocaleLowerCase("fr").includes(q));if(!q){resultats.innerHTML='<div class="no-results">Écris un thème dans la barre de recherche pour commencer.</div>';return}if(!entries.length){resultats.innerHTML='<div class="no-results">Aucun résultat. Essaie « Kyoto », « samouraï », « sakura » ou « histoire ».</div>';return}entries.forEach(([id,f])=>{const article=document.createElement("article");article.className="card";const div=document.createElement("div");div.className="card-body";const small=document.createElement("small");small.textContent="FICHE AZENOR";const h=document.createElement("h3");h.textContent=f.title;const p=document.createElement("p");p.textContent=f.sub;const b=document.createElement("button");b.className="text-link";b.textContent="OUVRIR LA FICHE →";b.addEventListener("click",()=>ouvrir(id));div.append(small,h,p,b);article.append(div);resultats.append(article)})}
+document.getElementById("searchBtn").addEventListener("click",rechercher);
+document.getElementById("searchInput").addEventListener("keydown",e=>{if(e.key==="Enter")rechercher()});
+document.getElementById("searchInput").addEventListener("input",()=>{if(!document.getElementById("searchInput").value.trim())resultats.innerHTML=""});
 </script>
-</body>
-</html>
+</body></html>
